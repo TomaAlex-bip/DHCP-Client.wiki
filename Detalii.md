@@ -13,18 +13,17 @@ Primul octet reprezintă codul opțiunii, al doilea oferă numărul de octeți c
 	
 2. DHCPOFFER - Serverul trimite acest mesaj ca răspuns la mesajul de DISCOVER al clientului. Acest mesaj conține și informatii de configurare.
 	
-3. DHCPREQUEST - Acest mesaj este transmis de client in urmatoarele cazuri: - după ce clientul pornește, trimite acest mesaj ca răspuns la mesajul de OFFER - după ce clientul se resetează, se trimite acest mesaj pentru a confirma configurația, incluzând și adresa IP alocată - după ce clientul iși obține adresa IP, acest mesaj se transmite pentru a reînnoi împrumutul adresei IP.
+3. DHCPREQUEST - Acest mesaj este transmis de client in urmatoarele cazuri: - după ce clientul pornește, trimite acest mesaj ca răspuns la mesajul de OFFER  /  după ce clientul se resetează, se trimite acest mesaj pentru a confirma configurația, incluzând și adresa IP alocată  /  după ce clientul iși obține adresa IP, acest mesaj se transmite pentru a reînnoi împrumutul adresei IP.
 
-	
-4	DHCPDECLINE
+4. DHCPDECLINE - Acest mesaj este transmis de server, pentru a notifica clientul că adresa IP alocată intră in conflict cu altă adresă IP. După acest mesaj, clientul face o cerere pentru o nouă adresă IP.
 
-5	DHCPACK	
+5. DHCPACK - Serverul trimite acest mesaj pentru a confirma mesajul de REQUEST al clientului. După ce clientul primește acest mesaj, obține si parametri de configurare, incluzând adresa IP.
   
-6	DHCPNAK	
+6. DHCPNAK - Serverul trimte acest mesaj pentru a respinge mesajul de REQUEST al clientului. Acest lucru se întâmplă atunci când nu mai sunt adrese IP disponibile. 
 
-7	DHCPRELEASE
+7. DHCPRELEASE - Clientul trimite acest mesaj către server pentru a-i dealoca adresa IP. Serverul apoi poate aloca adresa către alt client.
 
-8	DHCPINFORM
+8. DHCPINFORM - Clentul poate trimite acest mesaj, dupa ce iși obține propria adresa IP, pentru a obtine parametri de configurare a rețelei, precum adresa gateway si adresa serverului DNS.
 
 9	DHCPFORCERENEW	
 
