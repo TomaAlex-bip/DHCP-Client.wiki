@@ -15,7 +15,10 @@ Printre cele mai comune se enumeră:
 - 12 - specifică numele dispozitivului a unui client DHCP
 - 15 - specifică numele domeniului
 - 28 - specifică o adresă de difuzie
+- 51 - specifică timpul de împrumut a unei adrese
 - 53 - specifică un tip de mesaj DHCP
+- 58 - specifică timpul de reînnoire (T1)
+- 59 - specifică timpul de reînnoire (T2)
 - 184 - opțiune rezervată, se poate configura informația care să fie transmisă în această opțiune
 
 
