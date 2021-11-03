@@ -70,8 +70,28 @@ Atunci când un client DHCP se reconectează la o rețea, este posibil să își
 
 Acest procedeu constă in doi pași:
 
-1. Request - clientul transmite un mesaj de REQUEST care conține si adresa lui precedentă. Această adresa este adaugată la opțiunea 50.
+1. clientul transmite un mesaj de REQUEST care conține si adresa lui precedentă. Această adresa este adaugată la opțiunea 50.
 
-2. Acknowledgement - după ce serverul primește mesajul de REQUEST de la client, acesta caută în istoricul bazat pe adrese MAC. Dacă gasește o înregistrare cu adresa MAC, serverul răspunde clientului cu un mesaj de ACK pentru a-l notifica de posibilitatea reutilizării adresei anterioare. Altfel, serverul ignoră mesajul de REQUEST și așteaptă un nou mesaj de DISCOVER.
+2. după ce serverul primește mesajul de REQUEST de la client, acesta caută în istoricul bazat pe adrese MAC. Dacă gasește o înregistrare cu adresa MAC, serverul răspunde clientului cu un mesaj de ACK pentru a-l notifica de posibilitatea reutilizării adresei anterioare. Altfel, serverul ignoră mesajul de REQUEST și așteaptă un nou mesaj de DISCOVER.
+
+
+## **Reînnoirea adreselor IP**
+
+Adresele IP ale clienților DHCP au un timp de împrumut. Atunci când acest timp expiră adresa IP este dealocată pe server și poate fi folosită de alți clienți. Pentru a nu pierde adresa IP, clientul trebuie sa iși reînnoiască adresa.
+
+Acest procedeu consta in trei pași:
+
+1. când timpul de împrumut ajunge la 50% (T1) din valabilitatea lui, clientul trimite un REQUEST la server pentru o reînnoire. Dacă serverul reînnoiește timpul, acesta trimite sun mesaj ACK către client. Dacă serverul respinge rînnoirea timpului, acesta trimite un mesaj NAK catre client, iar apoi clientul trebuie sa trimită un mesaj DISCOVER pentru a încerca să primească o adresa nouă.
+
+2. dacă clientul nu primește niciun mesaj de la server cand se ajunge la 87.5% (T2) din timpul de împrumut, se repeta procedeul de mai sus.
+
+3. dacă clientul nu primeste un mesaj pana la expirarea timpului de împrumut, acesta se opreste din a folosi adresa IP respectivă și trimite un mesaj DISCOVER pentru a încerca sa obtină o altă adresă IP.
+
+
+
+
+
+
+
 
 
