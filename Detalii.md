@@ -1,3 +1,4 @@
+
 ## **Opțiuni**
 
 Opțiunile sunt elemente de date etichetate care oferă informații de control si parametri către un client DHCP.
@@ -21,6 +22,7 @@ Printre cele mai comune se enumeră:
 - 58 - specifică timpul de reînnoire (T1)
 - 59 - specifică timpul de reînnoire (T2)
 - 184 - opțiune rezervată, se poate configura informația care să fie transmisă în această opțiune
+
 
 
 ## **Mesaje**
@@ -64,6 +66,7 @@ Printre cele mai comune se enumeră:
 18. DHCPTLS
 
 
+
 ## **Reutilizarea adreselor IP**
 
 Atunci când un client DHCP se reconectează la o rețea, este posibil să își reutilizeze adresa IP alocată anterior.
@@ -73,6 +76,7 @@ Acest procedeu constă in doi pași:
 1. clientul transmite un mesaj de REQUEST care conține si adresa lui precedentă. Această adresa este adaugată la opțiunea 50.
 
 2. după ce serverul primește mesajul de REQUEST de la client, acesta caută în istoricul bazat pe adrese MAC. Dacă gasește o înregistrare cu adresa MAC, serverul răspunde clientului cu un mesaj de ACK pentru a-l notifica de posibilitatea reutilizării adresei anterioare. Altfel, serverul ignoră mesajul de REQUEST și așteaptă un nou mesaj de DISCOVER.
+
 
 
 ## **Reînnoirea adreselor IP**
@@ -89,7 +93,15 @@ Acest procedeu consta in trei pași:
 
 
 
+## **Multiple servere DHCP in rețea**
 
+Clientul nu știe câte servere exsită în rețea și nu poate afla acest lucru decât după ce transmite un mesaj de tip DISCOVER, și primește răspuns de la mai multe servere. În acea situație clientul alege unul dintre acele servere.
+
+
+
+## **Eliberarea resurselor**
+
+TO DO !
 
 
 
