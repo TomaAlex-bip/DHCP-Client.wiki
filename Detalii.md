@@ -15,6 +15,7 @@ Printre cele mai comune se enumeră:
 - 12 - specifică numele dispozitivului a unui client DHCP
 - 15 - specifică numele domeniului
 - 28 - specifică o adresă de difuzie
+- 50 - specifică adresa IP cerută
 - 51 - specifică timpul de împrumut a unei adrese
 - 53 - specifică un tip de mesaj DHCP
 - 58 - specifică timpul de reînnoire (T1)
@@ -62,5 +63,15 @@ Printre cele mai comune se enumeră:
 
 18. DHCPTLS
 
+
+## **Reutilizarea adreselor IP**
+
+Atunci când un client DHCP se reconectează la o rețea, este posibil să își reutilizeze adresa IP alocată anterior.
+
+Acest procedeu constă in doi pași:
+
+1. Request - clientul transmite un mesaj de REQUEST care conține si adresa lui precedentă. Această adresa este adaugată la opțiunea 50.
+
+2. Acknowledgement - după ce serverul primește mesajul de REQUEST de la client, acesta caută în istoricul bazat pe adrese MAC. Dacă gasește o înregistrare cu adresa MAC, serverul răspunde clientului cu un mesaj de ACK pentru a-l notifica de posibilitatea reutilizării adresei anterioare. Altfel, serverul ignoră mesajul de REQUEST și așteaptă un nou mesaj de DISCOVER.
 
 
