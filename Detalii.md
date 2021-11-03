@@ -9,11 +9,11 @@ Primul octet reprezintă codul opțiunii, al doilea oferă numărul de octeți c
 
 **Tipuri de mesaje:**
 
-1	DHCPDISCOVER
+1. DHCPDISCOVER - Un client transmite acest mesaj pentru a localiza serverul, atunci când clientul se conectează la rețea pentru prima dată.
 	
-2	DHCPOFFER
+2. DHCPOFFER - Serverul trimite acest mesaj ca răspuns la mesajul de DISCOVER al clientului. Acest mesaj conține și informatii de configurare.
 	
-3	DHCPREQUEST
+3. DHCPREQUEST - Acest mesaj este transmis de client in urmatoarele cazuri: - după ce clientul pornește, trimite acest mesaj ca răspuns la mesajul de OFFER - după ce clientul se resetează, se trimite acest mesaj pentru a confirma configurația, incluzând și adresa IP alocată - după ce clientul iși obține adresa IP, acest mesaj se transmite pentru a reînnoi împrumutul adresei IP.
 	
 4	DHCPDECLINE
 
