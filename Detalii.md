@@ -10,6 +10,14 @@ Valoarea codului opțiunii variază de la 0 la 255. O parte din opțiuni sunt pr
 Printre cele mai comune se enumeră:
 - 1 - specifică masca subrețelei
 - 3 - specifică adresa gateway
+- 4 - specifică timpul serverului
+- 6 - specifică adresa IP a serverului DNS
+- 12 - specifică numele dispozitivului a unui client DHCP
+- 15 - specifică numele domeniului
+- 28 - specifică o adresă de difuzie
+- 53 - specifică un tip de mesaj DHCP
+- 184 - opțiune rezervată, se poate configura informația care să fie transmisă în această opțiune
+
 
 ## **Mesaje**
 
