@@ -81,11 +81,11 @@ Adresele IP ale clienților DHCP au un timp de împrumut. Atunci când acest tim
 
 Acest procedeu consta in trei pași:
 
-1. când timpul de împrumut ajunge la 50% (T1) din valabilitatea lui, clientul trimite un REQUEST la server pentru o reînnoire. Dacă serverul reînnoiește timpul, acesta trimite sun mesaj ACK către client. Dacă serverul respinge rînnoirea timpului, acesta trimite un mesaj NAK catre client, iar apoi clientul trebuie sa trimită un mesaj DISCOVER pentru a încerca să primească o adresa nouă.
+1. când timpul de împrumut ajunge la 50% (T1) din valabilitatea lui, clientul trimite un REQUEST la server pentru o reînnoire. Dacă serverul reînnoiește timpul, acesta trimite un mesaj ACK către client. Dacă serverul respinge rînnoirea timpului, acesta trimite un mesaj NAK către client, iar apoi clientul trebuie să trimită un mesaj DISCOVER pentru a încerca să primească o adresa nouă.
 
-2. dacă clientul nu primește niciun mesaj de la server cand se ajunge la 87.5% (T2) din timpul de împrumut, se repeta procedeul de mai sus.
+2. dacă clientul nu primește niciun mesaj de la server cănd se ajunge la 87.5% (T2) din timpul de împrumut, se repetă procedeul de mai sus.
 
-3. dacă clientul nu primeste un mesaj pana la expirarea timpului de împrumut, acesta se opreste din a folosi adresa IP respectivă și trimite un mesaj DISCOVER pentru a încerca sa obtină o altă adresă IP.
+3. dacă clientul nu primește un mesaj până la expirarea timpului de împrumut, acesta se oprește din a folosi adresa IP respectivă și trimite un mesaj DISCOVER pentru a încerca să obțină o altă adresă IP.
 
 
 
