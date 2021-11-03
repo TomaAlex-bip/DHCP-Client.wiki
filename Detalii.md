@@ -1,10 +1,15 @@
 ## **Opțiuni**
 
 Opțiunile sunt elemente de date etichetate care oferă informații de control si parametri către un client DHCP.
+
 Acestea sunt transmise ca șir de octeți de lungime variabilă.
 
 Primul octet reprezintă codul opțiunii, al doilea oferă numărul de octeți care urmează a fi transmiși, iar restul țin de mesajul ce este transmis.
 
+Valoarea codului opțiunii variază de la 0 la 255. O parte din opțiuni sunt predefinite, iar altele pot fi definite de utilizator.
+Printre cele mai comune se enumeră:
+- 1 - specifică masca subrețelei
+- 3 - specifică adresa gateway
 
 ## **Mesaje**
 
