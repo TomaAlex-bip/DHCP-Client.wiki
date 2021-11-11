@@ -108,9 +108,14 @@ Acest procedeu consta in trei pași:
 
 Clientul nu știe câte servere exsită în rețea și nu poate afla acest lucru decât după ce transmite un mesaj de tip DISCOVER, și primește răspuns de la mai multe servere. În acea situație clientul alege unul dintre acele servere.
 
+De ce am avea mai mult de un server DHCP in retea?
+Pentru a nu avea un singur punct de esec ( daca un server pica, celelalte vor continua sa aloce adrese)
+Serverele trebuie sa imparta plaja de adrese a subretelei pentru a nu exista suprapuneri ( fiecare server are o gama de adrese din plaja totala ).
 
 
-## **Eliberarea resurselor**
+
+
+## **Alocarea adreselor IP**
 
 DHCP ofera 3 mecanisme pentru alocarea adreselor IP:
 
