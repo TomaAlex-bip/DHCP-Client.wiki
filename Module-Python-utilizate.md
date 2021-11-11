@@ -7,3 +7,4 @@ Pe partea de client, utilitatea acestuia sta, printre altele, in faptul ca dupa 
  
 ## **Tkinter**
 
+Tkinter  este un modul standard Python folosit pentru a realiza interfața grafică a aplicației. 
