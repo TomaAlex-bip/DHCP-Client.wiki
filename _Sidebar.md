@@ -4,7 +4,6 @@
 
 [Detalii](https://github.com/TomaAlex-bip/DHCP-Client/wiki/Detalii)
 
-[Module Python utilizate](https://github.com/TomaAlex-bip/DHCP-Client/wiki/ModulePythonutilizate)
-
+[Module Python utilizate](https://github.com/TomaAlex-bip/DHCP-Client/wiki/Module-Python-utilizate)
 [Bibliografie](https://github.com/TomaAlex-bip/DHCP-Client/wiki/Bibliografie)
 
