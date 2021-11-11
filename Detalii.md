@@ -113,8 +113,6 @@ Pentru a nu avea un singur punct de esec ( daca un server pica, celelalte vor co
 Serverele trebuie sa imparta plaja de adrese a subretelei pentru a nu exista suprapuneri ( fiecare server are o gama de adrese din plaja totala ).
 
 
-
-
 ## **Alocarea adreselor IP**
 
 DHCP ofera 3 mecanisme pentru alocarea adreselor IP:
@@ -126,6 +124,8 @@ Alocare dinamica-> este asignata o adresa temporara care este innoita fie la cer
 Alocare manuala -> adresa este aleasa de gazda ( adica admin/ utilizator ) si mesajele DHCP sunt folosite pentru a anunta serverul ca adresa a fost alocata.
 
 
+## **Implementare**
 
+Pentru implementare se va folosi modulul socket, un modul Python folosit adesea pentru implementarea de aplicatii de tip client-server. (e API-ul standard pentru accesul la stiva de comunicație)
 
 
