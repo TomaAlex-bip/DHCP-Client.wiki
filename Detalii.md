@@ -27,6 +27,13 @@ Printre cele mai comune se enumeră:
 
 ## **Mesaje**
 
+Un server DHCP si un client DHCP comunica prin mesaje DHCP. Aceste mesaje sunt transmise prin UDP ( User datagram protocol). De ce UDP si nu TCP ?  Pentru ca nu exista o conexiune stabilita inca, iar UDP functioneaza fara conexiune.
+Clientul DHCP foloseste portul 68 , iar serverul portul 67.
+
+Formatul mesajelor DHCP
+![](D:\Desktop\Facultate\Anul 3\RC-P\struct mesaje dhcp.PNG)
+
+
 **Tipuri de mesaje:**
 
 1. DHCPDISCOVER - Un client transmite acest mesaj pentru a localiza serverul, atunci când clientul se conectează la rețea pentru prima dată.
