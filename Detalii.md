@@ -72,6 +72,10 @@ Formatul mesajelor DHCP
 
 18. DHCPTLS
 
+Formatul mesajului : 236 bytes din care 128 file; 14 campuri + options
+
+ 
+![](https://www.tarunz.org/~vassilii/TAU/protocols/dhcp/frame.gif)
 
 
 ## **Reutilizarea adreselor IP**
@@ -108,7 +112,11 @@ Clientul nu știe câte servere exsită în rețea și nu poate afla acest lucru
 
 ## **Eliberarea resurselor**
 
-TO DO !
+DHCP ofera 3 mecanisme pentru alocarea adreselor IP:
+
+Alocare automata -> este asignata o adresa permanenta gazdei ( cunoscut si ca DHCP Reservation)
+Alocare dinamica-> este asignata o adresa temporara care este innoita fie la cerere fie cand expira lease time-ul. 
+Alocare manuala -> adresa este aleasa de gazda ( adica admin/ utilizator ) si mesajele DHCP sunt folosite pentru a anunta serverul ca adresa a fost alocata
 
 
 
