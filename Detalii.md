@@ -32,7 +32,9 @@ Clientul DHCP foloseste portul 68 , iar serverul portul 67.
 
 Formatul mesajelor DHCP
 
-![](D:\Desktop\Facultate\Anul 3\RC-P\struct mesaje dhcp.PNG)
+236 bytes din care 128 file; 14 campuri + options
+ 
+![](https://www.tarunz.org/~vassilii/TAU/protocols/dhcp/frame.gif)
 
 
 **Tipuri de mesaje:**
@@ -72,11 +74,6 @@ Formatul mesajelor DHCP
 17. DHCPLEASEQUERYSTATUS
 
 18. DHCPTLS
-
-Formatul mesajului : 236 bytes din care 128 file; 14 campuri + options
-
- 
-![](https://www.tarunz.org/~vassilii/TAU/protocols/dhcp/frame.gif)
 
 
 ## **Reutilizarea adreselor IP**
