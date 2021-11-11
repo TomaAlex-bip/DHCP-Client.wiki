@@ -121,10 +121,3 @@ Alocare dinamica-> este asignata o adresa temporara care este innoita fie la cer
 
 Alocare manuala -> adresa este aleasa de gazda ( adica admin/ utilizator ) si mesajele DHCP sunt folosite pentru a anunta serverul ca adresa a fost alocata.
 
-
-## **Implementare**
-
-Pentru implementare se va folosi modulul socket, un modul Python folosit adesea pentru implementarea de aplicatii de tip client-server. (e API-ul standard pentru accesul la stiva de comunicație)
-
-![](https://files.realpython.com/media/sockets-tcp-flow.1da426797e37.jpg)
-
