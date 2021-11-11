@@ -114,9 +114,11 @@ Clientul nu știe câte servere exsită în rețea și nu poate afla acest lucru
 
 DHCP ofera 3 mecanisme pentru alocarea adreselor IP:
 
-Alocare automata -> este asignata o adresa permanenta gazdei ( cunoscut si ca DHCP Reservation)
+Alocare automata -> este asignata o adresa permanenta gazdei ( cunoscut si ca DHCP Reservation).
+
 Alocare dinamica-> este asignata o adresa temporara care este innoita fie la cerere fie cand expira lease time-ul. 
-Alocare manuala -> adresa este aleasa de gazda ( adica admin/ utilizator ) si mesajele DHCP sunt folosite pentru a anunta serverul ca adresa a fost alocata
+
+Alocare manuala -> adresa este aleasa de gazda ( adica admin/ utilizator ) si mesajele DHCP sunt folosite pentru a anunta serverul ca adresa a fost alocata.
 
 
 
