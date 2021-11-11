@@ -31,6 +31,7 @@ Un server DHCP si un client DHCP comunica prin mesaje DHCP. Aceste mesaje sunt t
 Clientul DHCP foloseste portul 68 , iar serverul portul 67.
 
 Formatul mesajelor DHCP
+
 ![](D:\Desktop\Facultate\Anul 3\RC-P\struct mesaje dhcp.PNG)
 
 
