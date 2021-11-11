@@ -8,4 +8,4 @@ https://support.huawei.com/enterprise/en/doc/EDOC1100112351/225eec10/dhcp-messag
 
 https://www.ibm.com/docs/en/i/7.2?topic=dhcp-network-topology-considerations
 
-https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/ipaddr_dhcp/configuration/15-sy/dhcp-15-sy-book/dhcp-overview.html
+https://realpython.com/python-sockets/
