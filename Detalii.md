@@ -32,6 +32,8 @@ Clientul DHCP foloseste portul 68 , iar serverul portul 67.
 
 Formatul mesajelor DHCP
 
+TO DO: de schimbat poza
+
 236 bytes din care 128 file; 14 campuri + options
  
 ![](https://www.tarunz.org/~vassilii/TAU/protocols/dhcp/frame.gif)
