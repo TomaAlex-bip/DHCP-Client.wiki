@@ -32,6 +32,8 @@ Clientul DHCP foloseste portul 68 , iar serverul portul 67.
 
 Formatul mesajelor DHCP
 
+![](https://download-hk.huawei.com/mdl/image/download?uuid=0478ce68b80c4787a4cb44486abcf15d)
+
 236 bytes din care 128 file; 14 campuri + options
 
 
