@@ -104,7 +104,7 @@ Acest procedeu consta in trei pași:
 
 ## **Multiple servere DHCP in rețea**
 
-Clientul nu știe câte servere exsită în rețea și nu poate afla acest lucru decât după ce transmite un mesaj de tip DISCOVER, și primește răspuns de la mai multe servere. În acea situație clientul alege unul dintre acele servere.
+Clientul nu știe câte servere exsită în rețea și nu poate afla acest lucru decât după ce transmite un mesaj de tip DISCOVER, și primește răspuns de la mai multe servere. În acea situație clientul alege unul dintre acele servere. Alegerea este in functie de timpul de raspuns al serverului. Implementarea a fost realizata in umatoarea maniera: clientul trimite un mesaj de DISCOVER, la care unul sau mai multe servere raspund, clientul asteapta un anumit timp, dupa care incepe sa trimita mesaje de REQUEST in ordinea in care a primit OFFER de la servere, daca un server nu raspunde in intervalul stabilit de client, se trece la urmatourul mesaj de OFFER de la un alt server, si asa mai departe.
 
 De ce am avea mai mult de un server DHCP in retea?
 Pentru a nu avea un singur punct de esec ( daca un server pica, celelalte vor continua sa aloce adrese)
