@@ -10,3 +10,30 @@ Pe partea de client, utilitatea acestuia sta, printre altele, in faptul ca dupa 
 ## **Tkinter**
 
 Tkinter  este un modul standard Python folosit pentru a realiza interfața grafică a aplicației. 
+
+## **Threading**
+
+Permite crearea și managementul firelor de executie concurente.
+
+## **Struct**
+
+Modulul struct e folosit ppentru conversia tipurilor de date native Python in siruri de bytes si vice versa.
+Conversia se realizeaza prin functiile pack() si unpack().
+
+## **Time**
+
+Modulul time contine functii utile pentru sarcini ce au legatura cu timpul.
+Functia sleep() este printre cele mai utilizate. Aceasta intrerupe firul de executie curent pentru un numar de secunde.
+
+## **Sys**
+
+Ne permite să accesăm parametri și funcții specifice sistemului precum sys.exit().
+
+## **Select**
+
+Permite verificarea datelor primite pe unul sau mai multe socket-uri, pipe-uri, etc.
+
+## **Random**
+
+Folosit pentru generearea de numere intamplatoare.
+
