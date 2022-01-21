@@ -4,7 +4,7 @@ Tipurile de mesaje sunt implementate conform formatului BOOTP + magic cookie.
 
 ![](https://github.com/TomaAlex-bip/DHCP-Client/blob/main/discover.JPG)
 
-# op = tipul de mesaj. Poate fi 1 = BOOTREQUEST, 2 = BOOTREPLY;
+** op ** = tipul de mesaj. Poate fi 1 = BOOTREQUEST, 2 = BOOTREPLY;
 htype = Hardware address type; 1 pentru Ethernet;
 hlen  = Hardware address length;
 hops          
