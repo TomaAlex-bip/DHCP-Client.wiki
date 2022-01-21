@@ -48,3 +48,41 @@ Tipurile de mesaje sunt implementate conform formatului BOOTP + magic cookie.
 
 Pachetul este creat prin intermediul functiei pack() din modulul struct. Despachetarea pachetelor primite se face cu ajutorul functiei unpack().
 
+
+
+## **Network Interface**
+
+Folosim libraria socket pentru a crea un socket de UDP.
+
+**self.__socket = socket.socket(socket.AF_INET, socket.SOCK_DGRAM, socket.IPPROTO_UDP)**
+
+
+Asociere interfata cu port
+
+**self.__socket.bind((interfaceAddress, clientPort))**
+
+
+Activare optiune transmitere pachete de difuzie
+
+**self.__socket.setsockopt(socket.SOL_SOCKET, socket.SO_BROADCAST, 1)**
+
+
+Activare optiune refolosire port (portul 68 este folosit si de clientul DHCP al sistemului de operare)
+
+**self.__socket.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)**
+
+
+*Sunt create threaduri separate pentru trimitere, primire de date, reinnoire, update la interfata cu ajutorul constructorului Thread;
+
+
+*Pentru receptionarea mesajelor apelam la functia sistem IO -select- pentru a verifca daca socket-ul are date in bufferul de receptie si la functia recvfrom din modulul socket
+
+*Pentru trimiterea mesajelor apelam la functia sendto din modulul socket
+
+
+
+
+## **Implementarea mecanismului de renew**
+
+
+In momentul in care lease time-ul ajunge la jumatate, se trimite un mesaj de Request; In cazul in care serverul nu raspune, se mai trimite o data cand lease time-ul ajunge la 87.5 %; Daca lease time-ul expira si adresa nu a fost reinnoita, se trimite un mesaj de release si se reincepe procedeul de achizitie a unei adrese IP prin trimitere de mesaj de tip Discover.
