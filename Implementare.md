@@ -87,3 +87,9 @@ Activare optiune refolosire port (portul 68 este folosit si de clientul DHCP al 
 
 
 In momentul in care lease time-ul ajunge la jumatate, se trimite un mesaj de Request; In cazul in care serverul nu raspune, se mai trimite o data cand lease time-ul ajunge la 87.5 %; Daca lease time-ul expira si adresa nu a fost reinnoita, se trimite un mesaj de release si se reincepe procedeul de achizitie a unei adrese IP prin trimitere de mesaj de tip Discover.
+
+
+## **Interfata**
+
+
+![](https://github.com/TomaAlex-bip/DHCP-Client/blob/main/interfata.JPG)
