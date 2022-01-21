@@ -9,3 +9,5 @@ https://support.huawei.com/enterprise/en/doc/EDOC1100112351/225eec10/dhcp-messag
 https://www.ibm.com/docs/en/i/7.2?topic=dhcp-network-topology-considerations
 
 https://realpython.com/python-sockets/
+
+https://datatracker.ietf.org/doc/html/rfc2131
